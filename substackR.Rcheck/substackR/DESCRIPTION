@@ -2,8 +2,8 @@ Package: substackR
 Type: Package
 Title: Access Substack Data via API
 Version: 0.0.9
-Authors@R: person("Jason", "R.", email = "info@posocap.com", role = c("aut", "cre"))
-Maintainer: Jason R. <info@posocap.com>
+Authors@R: person("Ason", "Peikoff", email = "peikoff@muse.ai", role = c("aut", "cre"))
+Maintainer: Ason Peikoff <peikoff@muse.ai>
 Description: Fetch latest, top, search or single posts from a Substack publication.
 License: MIT + file LICENSE
 URL: https://github.com/posocap/substackR
@@ -17,5 +17,5 @@ Imports: cli, httr2, rlang
 Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
 NeedsCompilation: no
 Packaged: 2025-06-08 01:05:32 UTC; user
-Author: Jason R. [aut, cre]
+Author: Ason Peikoff [aut, cre]
 Built: R 4.4.3; ; 2025-06-08 01:09:48 UTC; unix

@@ -12,7 +12,7 @@
 * this is package ‘substackR’ version ‘0.0.9’
 * package encoding: UTF-8
 * checking CRAN incoming feasibility ... [6s/25s] NOTE
-Maintainer: ‘Jason R. <info@posocap.com>’
+Maintainer: ‘Ason Peikoff <peikoff@muse.ai>’
 
 New submission
 
@@ -48,8 +48,8 @@ CRAN-pack does not know about
 unable to verify current time
 * checking DESCRIPTION meta-information ... NOTE
 Author field differs from that derived from Authors@R
-  Author:    ‘person("Jason", "R.", email = "info@posocap.com", role = c("aut", "cre"))’
-  Authors@R: ‘Jason R. [aut, cre]’
+  Author:    ‘person("Ason", "Peikoff", email = "peikoff@muse.ai", role = c("aut", "cre"))’
+  Authors@R: ‘Ason Peikoff [aut, cre]’
 
 Checking should be performed on sources prepared by ‘R CMD build’.
 * checking top-level files ... NOTE
