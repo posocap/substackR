@@ -1,9 +1,9 @@
 Package: substackR
 Type: Package
 Title: Access Substack Data via API
-Version: 0.0.9
-Authors@R: person("Jason", "R.", email = "info@posocap.com", role = c("aut", "cre"))
-Maintainer: Jason R. <info@posocap.com>
+Version: 0.1.16
+Authors@R: person("Ason", "Peikoff", email = "peikoff@muse.ai", role = c("aut", "cre"))
+Maintainer: Ason Peikoff <peikoff@muse.ai>
 Description: Fetch latest, top, search or single posts from a Substack publication.
 License: MIT + file LICENSE
 URL: https://github.com/posocap/substackR
